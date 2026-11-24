@@ -5,7 +5,7 @@ public class RentalDemo {
                 new Motor("Trail KLX"),
                 new Mobil("Xenia"),
                 new Sepeda("Polygon"),
-                new Jeep("Suv Cross Over"),
+                new Jeep("Suv Cross"),
         };
         int hari = 5;
         double total = 0;
