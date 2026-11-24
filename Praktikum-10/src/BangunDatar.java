@@ -1,5 +1,6 @@
 public abstract class BangunDatar {
     protected String namaBangun;
+    protected int sisi;
     public BangunDatar(String namaBangun){
         this.namaBangun = namaBangun;
     }
