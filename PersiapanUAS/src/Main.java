@@ -1,14 +1,14 @@
 public class Main {
     public static void main(String[] args){
-        Hewan h1 = new Hewan("Burung",50000);
-        System.out.println(h1.getNama() + " : " + h1.hitungBiaya());
-        h1.setbiayaDasar(-5000);
-        h1.setbiayaDasar(20000);
-        System.out.println(h1.getNama() + " : " + h1.hitungBiaya());
-        Kucing k = new Kucing("Mimi", 20000,30000);
-        Anjing a = new Anjing("Doggo", 50000, 2000);
-        System.out.println(k.getNama() + " : " + k.hitungBiaya());
-        System.out.println(a.getNama() + " : " + a.hitungBiaya());
+        Hewan[] daftar = new Hewan[4];
+        daftar[0] = new Hewan("Burung", 100000);
+        daftar[1] = new Kucing("Mimi", 200000, 30);
+        daftar[2] = new Anjing("Doggo", 300000, 20);
+        daftar[3] = new Kucing("Tom",120000,25000);
+        System.out.println("--- Daftar Biaya Perawatan ---");
+        for (Hewan h : daftar) {
+            System.out.println(h.getNama() + " : " + h.hitungBiaya());
+        }
     }
 }
 class Hewan {
